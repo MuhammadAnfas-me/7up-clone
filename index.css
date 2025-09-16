@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+}
+.header{
+    height: 110px;
+    width: 100%;
+    background-color: rgb(0, 210, 198);
+    display: flex;
+    
+    z-index: 1;
+}.logoimage{
+    height: 85px;
+    padding: 14px;
+    padding-left: 22px;
+}.nav-bar{
+    width: 70%;
+    font-size: 22px;
+    color: #fff;
+    align-content: space-evenly;
+}
+.list1{
+    list-style-type: none;
+    display: flex;
+    padding-left: 771px;
+    gap: 32px;
+}.icons{
+    padding: 43px;
+    padding-left: 85px;
+    font-size: 23px;
+    color: #fff;
+}.mainimage1{
+    width: 100%;
+}.maintext{
+    position: absolute;
+    MARGIN-TOP: -479px;
+    margin-left: 79px;
+    font-size: 67px;
+    color: #fff;
+    font-weight: 900;
+}.btn-learn{
+    
+    position: absolute;
+    margin-left: 76px;
+        margin-top: -296px;
+    width: 146px;
+    height: 53px;
+    border-radius: 39px;
+    border: 2px solid #fff;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: transparent;
+
+}.mainimage2{
+    width: 100%;
+    position: relative;
+}.bigbutton1{
+    width: 45%;
+    height: 189px;
+    position: absolute;
+    margin-top: -445px;
+    margin-left: 28%;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;   
+}.recipes{
+    padding-left: 38%;
+    padding-top: 14px;
+    color: #fff;
+}.baketext{
+    padding-left: 18%;
+    padding-top: 16px;
+    color: #fff;
+}.btn-view{
+    margin-left: 35%;
+    margin-top: 27px;
+    color: #fff;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 20px;
+    width: 179px;
+    height: 44px;
+}.mainimage3{
+    width: 100%;
+    position: relative;
+}
+.store{
+    padding-left: 36%;
+    padding-top: 14px;
+    color: #fff;
+}.findtext{
+    padding-left: 11%;
+    padding-top: 16px;
+    color: #fff;
+}.btn-find{
+    margin-left: 36%;
+    margin-top: 27px;
+    color: #fff;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 20px;
+    width: 179px;
+    height: 44px;
+}.footer{
+    justify-content: center;
+    height: 100px;
+    width: 100%;
+    background-color:#2d2f33;
+    margin-top: -4px;
+    color: #fff;
+}.list2{
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    padding-top: 5px;
+    font-size: 14px;
+}.footer1{
+    padding-left: 19%;
+}.footer2{
+    padding-left: 27%;
+    padding-top: 1%;
+}
